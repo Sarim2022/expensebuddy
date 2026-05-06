@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">moneybud</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_activity">Activity</string>
+    <string name="content_desc_home">Home</string>
+    <string name="content_desc_activity">Activity</string>
+
+    <!-- Splash -->
+    <string name="splash_line_1">Take control of</string>
+    <string name="splash_line_2">your money</string>
+    <string name="splash_tagline">Track expenses, income,\nlend &amp; borrow easily.</string>
+    <string name="splash_get_started">Get started</string>
+    <string name="content_desc_splash_logo">App logo</string>
+
+    <!-- User details -->
+    <string name="user_details_header">Add your details for app</string>
+    <string name="nothing"> </string>
+    <string name="user_details_title">Add your information</string>
+    <string name="user_details_name_hint">Enter Name</string>
+    <string name="user_details_wallet_hint">Enter Wallet Name</string>
+    <string name="user_details_amount_hint">Set initial Balance ₹</string>
+    <string name="user_details_next">Next</string>
+    <string name="choose_avatar_title">Choose Avatar</string>
+    <string name="add_avatar">Add Avatar</string>
+    <string name="content_desc_gallery">Pick from gallery</string>
+    <string name="content_desc_profile_avatar">Profile picture</string>
+
+    <!-- Home -->
+    <string name="home_active_contacts">Active Contacts</string>
+    <string name="home_total_balance">Total Balance</string>
+    <string name="home_finance_expense">Expense</string>
+    <string name="home_finance_income">Income</string>
+    <string name="home_finance_lend">Lend</string>
+    <string name="home_finance_borrowed">Borrowed</string>
+    <string name="home_search">Search</string>
+    <string name="home_refresh">Refresh</string>
+    <string name="home_menu">Menu</string>
+    <string name="home_settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_back">Back</string>
+    <string name="settings_user_profile">User profile</string>
+    <string name="settings_user_name">User name</string>
+    <string name="settings_user_wallet">Wallet</string>
+    <string name="settings_add_wallet">Add new wallet</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_export_pdf">Export all transactions to PDF</string>
+    <string name="settings_export_pdf_sub">Share a one-page summary</string>
+    <string name="settings_export_empty">No transactions to export</string>
+    <string name="settings_export_share_title">Share PDF</string>
+    <string name="settings_splitwise">Splitwise</string>
+    <string name="settings_splitwise_toast">Splitwise integration — coming soon</string>
+    <string name="settings_future_soon">Coming soon</string>
+    <string name="settings_version_line">App version %1$s</string>
+    <string name="settings_developer">Developer: Moneybud</string>
+    <string name="settings_logout">Log out</string>
+    <string name="home_add_transaction">Add transaction</string>
+    <string name="home_recent_transactions">Recent transactions</string>
+    <string name="home_no_transactions">No transactions yet</string>
+
+    <!-- Transaction sheet -->
+    <string name="transaction_sheet_title">Add Transaction</string>
+    <string name="transaction_field_title">Title</string>
+    <string name="choose_catogory">Chose Catogory</string>
+    <string name="transaction_field_amount">Amount</string>
+    <string name="transaction_field_category">Category</string>
+    <string name="transaction_field_contact">Contact</string>
+    <string name="transaction_field_contact_hint">Phone or reference</string>
+    <string name="transaction_field_notes">Notes</string>
+    <string name="transaction_field_notes_hint">Optional notes</string>
+    <string name="transaction_field_date">Date</string>
+    <string name="transaction_add">Add</string>
+    <string name="action_close">Close</string>
+    <string name="category_expense">Expense</string>
+    <string name="category_income">Income</string>
+    <string name="category_lend">Lend</string>
+    <string name="category_borrowed">Borrowed</string>
+
+    <!-- Logout -->
+    <string name="logout_title">Logout</string>
+    <string name="logout_message">Are you sure you want to logout?</string>
+    <string name="logout_confirm">Confirm</string>
+    <string name="logout_cancel">Cancel</string>
+
+    <!-- Currency -->
+    <string name="currency_symbol">₹</string>
+
+    <!-- Reset Account -->
+    <string name="settings_reset_account">Reset Account</string>
+    <string name="settings_reset_account_sub">Clear all data and restart</string>
+    <string name="reset_account_title">Reset Account?</string>
+    <string name="reset_account_message">This will delete all your transactions and profile data permanently. This action cannot be undone.</string>
+
+</resources>
